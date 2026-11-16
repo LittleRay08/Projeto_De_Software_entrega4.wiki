@@ -4,8 +4,8 @@ Implementação em **Java** do cenário **"Assinar Plano de Marmitas"** da plata
 *Minha Refeição*, traduzindo os modelos de projeto (Diagrama de Sequência e Diagrama
 de Classes de Projeto) em código, com persistência em arquivo **CSV**.
 
-> **Integrante:** Rayane Yumi — RA: 10410892
-> **Vale:** 20% da nota da N2
+> **Integrante:** Rayane Yumi — RA: 10410892.      
+> **Link do video:** [Projeto de Software](https://youtu.be/cQt-zx9LGRs?si=wxYkL4zkef0qKxwb)
 
 ---
 
